@@ -1,0 +1,55 @@
+{
+  "name": "c2pa-chain-reader",
+  "version": "0.1.0",
+  "description": "Read an image's full C2PA Content Credentials history (every manifest, not only the active one), IPTC AI labels and EXIF in the browser or Node. No upload, zero dependencies.",
+  "keywords": [
+    "c2pa",
+    "content-credentials",
+    "content-authenticity",
+    "provenance",
+    "jumbf",
+    "manifest",
+    "iptc",
+    "digital-source-type",
+    "exif",
+    "xmp",
+    "ai-image",
+    "ai-label",
+    "image-metadata",
+    "browser"
+  ],
+  "homepage": "https://aiphotoreal.com/check-photo-metadata",
+  "license": "MIT",
+  "author": "AIPhotoReal (https://aiphotoreal.com)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./bytes": {
+      "types": "./dist/bytes.d.ts",
+      "default": "./dist/bytes.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.3"
+  }
+}
