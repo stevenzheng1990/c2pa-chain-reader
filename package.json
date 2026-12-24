@@ -19,6 +19,13 @@
     "browser"
   ],
   "homepage": "https://aiphotoreal.com/check-photo-metadata",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stevenzheng1990/c2pa-chain-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/stevenzheng1990/c2pa-chain-reader/issues"
+  },
   "license": "MIT",
   "author": "AIPhotoReal (https://aiphotoreal.com)",
   "type": "module",
